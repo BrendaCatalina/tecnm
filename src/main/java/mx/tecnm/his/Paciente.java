@@ -1,6 +1,6 @@
 package mx.tecnm.his;
 
-public class pacientes {
+public class Paciente {
 
     private String id;
     private String name;
@@ -9,10 +9,12 @@ public class pacientes {
     private int age;
     private String lastVisit;
 
-    public pacientes() {
+    // Constructor vacío
+    public Paciente() {
     }
 
-    public pacientes(String id, String name, String documentId,
+    // Constructor con todos los datos
+    public Paciente(String id, String name, String documentId,
                     String status, int age, String lastVisit) {
 
         this.id = id;
@@ -23,6 +25,7 @@ public class pacientes {
         this.lastVisit = lastVisit;
     }
 
+    // Getter y Setter de id
     public String getId() {
         return id;
     }
@@ -31,6 +34,7 @@ public class pacientes {
         this.id = id;
     }
 
+    // Getter y Setter de name
     public String getName() {
         return name;
     }
@@ -39,6 +43,7 @@ public class pacientes {
         this.name = name;
     }
 
+    // Getter y Setter de documentId
     public String getDocumentId() {
         return documentId;
     }
@@ -47,6 +52,7 @@ public class pacientes {
         this.documentId = documentId;
     }
 
+    // Getter y Setter de status
     public String getStatus() {
         return status;
     }
@@ -55,6 +61,7 @@ public class pacientes {
         this.status = status;
     }
 
+    // Getter y Setter de age
     public int getAge() {
         return age;
     }
@@ -63,6 +70,7 @@ public class pacientes {
         this.age = age;
     }
 
+    // Getter y Setter de lastVisit
     public String getLastVisit() {
         return lastVisit;
     }
