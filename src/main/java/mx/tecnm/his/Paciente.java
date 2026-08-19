@@ -1,19 +1,25 @@
 package mx.tecnm.his;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name = "pacientes")
 public class Paciente {
 
+    @Id
     private String id;
+
     private String name;
     private String documentId;
     private String status;
     private int age;
     private String lastVisit;
 
-    // Constructor vacío
     public Paciente() {
     }
 
-    // Constructor con todos los datos
     public Paciente(String id, String name, String documentId,
                     String status, int age, String lastVisit) {
 
@@ -25,7 +31,6 @@ public class Paciente {
         this.lastVisit = lastVisit;
     }
 
-    // Getter y Setter de id
     public String getId() {
         return id;
     }
@@ -34,7 +39,6 @@ public class Paciente {
         this.id = id;
     }
 
-    // Getter y Setter de name
     public String getName() {
         return name;
     }
@@ -43,7 +47,6 @@ public class Paciente {
         this.name = name;
     }
 
-    // Getter y Setter de documentId
     public String getDocumentId() {
         return documentId;
     }
@@ -52,7 +55,6 @@ public class Paciente {
         this.documentId = documentId;
     }
 
-    // Getter y Setter de status
     public String getStatus() {
         return status;
     }
@@ -61,7 +63,6 @@ public class Paciente {
         this.status = status;
     }
 
-    // Getter y Setter de age
     public int getAge() {
         return age;
     }
@@ -70,7 +71,6 @@ public class Paciente {
         this.age = age;
     }
 
-    // Getter y Setter de lastVisit
     public String getLastVisit() {
         return lastVisit;
     }
