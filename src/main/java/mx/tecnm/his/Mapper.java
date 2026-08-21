@@ -5,5 +5,5 @@ import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface Mapper extends JpaRepository<Pacientes, Long> {
 
-    List<Pacientes> findByNombre(String name);
+    List<Pacientes> findByName(String name);
 }

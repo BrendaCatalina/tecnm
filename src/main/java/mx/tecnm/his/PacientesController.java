@@ -20,5 +20,10 @@ public class PacientesController {
     public List<Pacientes> obtenerPacientes() {
          return mapper.findAll();
     }
+     // POST: insertar un paciente
+    @PostMapping
+    public Pacientes insertarPaciente(@RequestBody Pacientes paciente) {
+        return mapper.save(paciente);
+    }
 
 }
