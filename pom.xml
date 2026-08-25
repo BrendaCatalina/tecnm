@@ -26,7 +26,7 @@
         <!-- Spring Boot para crear la API REST -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web</artifactId>
+            <artifactId>spring-boot-starter-webmvc</artifactId>
         </dependency>
 
         <!-- Spring Data JPA para conectar las clases con PostgreSQL -->
