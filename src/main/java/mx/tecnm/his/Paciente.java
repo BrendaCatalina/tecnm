@@ -6,7 +6,7 @@ import jakarta.persistence.Table;
 
 @Entity
 @Table(name = "pacientes")
-public class Pacientes {
+public class Paciente {
 
     @Id
     String id;
@@ -16,10 +16,10 @@ public class Pacientes {
     int age;
     String lastVisit;
 
-    public Pacientes() {
+    public Paciente() {
     }
 
-    public Pacientes(String id, String name, String documentId,
+    public Paciente(String id, String name, String documentId,
                      String status, int age, String lastVisit) {
 
         this.id = id;

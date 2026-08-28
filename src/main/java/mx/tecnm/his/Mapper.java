@@ -3,7 +3,7 @@ package mx.tecnm.his;
 import java.util.List;
 import org.springframework.data.jpa.repository.JpaRepository;
 
-public interface Mapper extends JpaRepository<Pacientes, Long> {
+public interface Mapper extends JpaRepository<Paciente, Long> {
 
-    List<Pacientes> findByName(String name);
+    List<Paciente> findByName(String name);
 }

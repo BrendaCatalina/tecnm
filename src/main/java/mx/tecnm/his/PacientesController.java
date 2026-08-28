@@ -6,7 +6,7 @@ import java.util.*;
 
 @CrossOrigin(origins = "*")
 @RestController
-@RequestMapping("/api/pacientes")
+@RequestMapping("/api/paciente")
 public class PacientesController {
 
    
@@ -17,12 +17,12 @@ public class PacientesController {
     }
 
     @GetMapping
-    public List<Pacientes> obtenerPacientes() {
+    public List<Paciente> obtenerPacientes() {
          return mapper.findAll();
     }
      // POST: insertar un paciente
     @PostMapping
-    public Pacientes insertarPaciente(@RequestBody Pacientes paciente) {
+    public Paciente insertarPaciente(@RequestBody Paciente paciente) {
         return mapper.save(paciente);
     }
 
